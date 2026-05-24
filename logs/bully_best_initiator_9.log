@@ -1,0 +1,14 @@
+=== BULLY | initiator=9 | failed_leader=10 ===
+[Hop 1] Node 9 -> Node 1: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 2: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 3: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 4: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 5: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 6: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 7: COORDINATOR payload=9
+[Hop 1] Node 9 -> Node 8: COORDINATOR payload=9
+
+--- Summary ---
+Messages: 8
+Hops: 1
+Time (s): 1.185
