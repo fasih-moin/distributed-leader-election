@@ -35,21 +35,3 @@ Metrics: total messages, network hops, wall-clock time (with 50 ms per send).
 ## Requirements
 
 - Python 3.9+ (stdlib only — no pip packages required)
-
-## Push to GitHub
-
-```bash
-# From this folder (after creating an empty repo on GitHub)
-git init
-git add .
-git commit -m "Add Bully and Ring leader election simulation"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/distributed-leader-election.git
-git push -u origin main
-```
-
-Or with GitHub CLI:
-
-```bash
-gh repo create distributed-leader-election --public --source=. --remote=origin --push
-```
